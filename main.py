@@ -9,9 +9,9 @@ from telethon.errors import SessionPasswordNeededError, PhoneCodeInvalidError
 # Replace these with your actual API credentials.
 # These are defined in the source code for transparency.
 # ==========================================
-BOT_TOKEN = "8817419677:AAHuizCfay5ou4QKN7WDA7lTA34UJ5OaNp0"
-API_ID =  30842203    # Your Telegram API ID (Integer)
-API_HASH = "6b64dd14b635b99d5bb820448542f45b"  # Your Telegram API Hash (String)
+BOT_TOKEN = "Enter BOT TOKEN"
+API_ID =     # Your Telegram API ID (Integer)
+API_HASH = "HASH"  # Your Telegram API Hash (String)
 
 # ==========================================
 # 📁 FOLDER CREATION (Zero-Trust Architecture)
